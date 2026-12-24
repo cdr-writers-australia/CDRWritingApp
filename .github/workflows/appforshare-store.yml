@@ -1,0 +1,19 @@
+name: AppForShare store build
+on:
+  push:
+    tags: ['*']
+  workflow_dispatch:
+
+jobs:
+  store:
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    uses: appforshare/store-build/.github/workflows/build.yml@v1
+    with:
+      listing: '58'
+      package: org.cdrwritersaustralia.app
+      module: 'app'
+      flavor: ''
+      build-type: 'release'
