@@ -1,0 +1,4 @@
+#Wed Dec 09 10:26:56 IST 2026
+base.0=C\:\\laragon\\app\\cdr-app\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+renamed.0=classes.dex
+path.0=classes.dex
